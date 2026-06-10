@@ -1,7 +1,7 @@
 # SpaceX Falcon 9 First Stage Landing Prediction
 
 ## Overview
-This repository contains my capstone project for the Coursera/(IBM Data Science Professional Certificate)[https://www.coursera.org/professional-certificates/ibm-data-science]. The project analyzes SpaceX Falcon 9 launch data and builds a machine learning model to predict whether the first stage will land successfully.
+This repository contains my capstone project for the Coursera/[IBM Data Science Professional Certificate](https://www.coursera.org/professional-certificates/ibm-data-science). The project analyzes SpaceX Falcon 9 launch data and builds a machine learning model to predict whether the first stage will land successfully.
 
 ## Business Problem
 SpaceX is able to reduce launch costs because the Falcon 9 first stage can be reused. Predicting landing success helps estimate launch cost competitiveness and supports data-driven decision-making for a competing company.
@@ -102,7 +102,7 @@ This project explores the factors associated with successful Falcon 9 first-stag
    ```
 
 ## Course Information
-This project was completed as part of the (**Applied Data Science Capstone**)[https://www.coursera.org/learn/applied-data-science-capstone] course on Coursera.
+This project was completed as part of the [**Applied Data Science Capstone**](https://www.coursera.org/learn/applied-data-science-capstone) course on Coursera.
 
 ## Acknowledgments
 Thanks to Coursera, IBM Skills Network, and the course instructors for the project framework and learning materials.

@@ -102,7 +102,7 @@ This project explores the factors associated with successful Falcon 9 first-stag
    ```
 
 ## Course Information
-This project was completed as part of the **Applied Data Science Capstone** course on Coursera.
+This project was completed as part of the (**Applied Data Science Capstone**)[https://www.coursera.org/learn/applied-data-science-capstone] course on Coursera.
 
 ## Acknowledgments
 Thanks to Coursera, IBM Skills Network, and the course instructors for the project framework and learning materials.
